@@ -8,6 +8,6 @@
  *    hoặc cho phép giáo viên nhập URL/Key ngay trong mục "Thiết lập & Supabase".
  */
 window.TCM_SUPABASE_DEFAULTS = {
-  url: 'sb_publishable_FSppZ2b5ZU8tJUoEIYmFZg_N3vIL3G9',      // Ví dụ: 'https://abcdefghijklm.supabase.co'
+  url: 'https://jizbyjbzyfqvsaqhcazk.supabase.co',      // Ví dụ: 'https://abcdefghijklm.supabase.co'
   anonKey: 'sb_publishable_FSppZ2b5ZU8tJUoEIYmFZg_N3vIL3G9'   // Ví dụ: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...'
 };
